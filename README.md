@@ -17,7 +17,7 @@ Yin und Yang als Prinzip strategischer Analyse: jedes Muster aus der Sicht desse
 ## PDF, Video und weitere Fassungen
 
 - [PDF auf Deutsch, 18 Seiten](https://github.com/RubynVedder/36-stratagems-in-the-mirror/blob/main/Die_36_Strategeme_im_Spiegel_v3_mit_Matrix.pdf)
-- [Video (DE/EN, 3:44)](https://youtu.be/dxbv2mlqMKk)
+- [Video (DE/EN, 3:44)](https://youtu.be/vVePei6dVZM)
 - [English interactive version](https://rubynvedder.github.io/36-stratagems-in-the-mirror/)
 - [Projekt mit beiden PDFs · project with both PDFs](https://github.com/RubynVedder/36-stratagems-in-the-mirror)
 - [Fassung für Jugendliche: 36 Strategeme einfach erklärt](https://rubynvedder.github.io/36-strategeme-einfach-erklaert/)
